@@ -10,7 +10,7 @@
 
 <img align="right" width="300" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
 
-- 🎓 **B.Tech CSE** @ Lovely Professional University (CGPA: 8.48)
+- 🎓 **B.Tech CSE** @ Lovely Professional University (CGPA: 8.5)
 - 💻 Full Stack Developer (MERN) with strong focus on backend & real-time systems
 - 🚀 Built scalable web apps, real-time collaboration platforms & AI-powered tools
 - 🌱 Currently exploring **Docker, AWS, Kubernetes, CI/CD & System Design**
